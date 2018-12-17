@@ -2,4 +2,4 @@
 
 [点击下载](http://119.23.46.107/download/zhuge.apk)诸葛胜率模拟器
 
-[更多信息](http://www.rbsoft888.com/lebo/zhuge.html)
+[更多信息](http://119.23.46.107/zhuge.html)
